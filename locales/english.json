@@ -1,0 +1,42 @@
+{
+  "greeting": "Hello! I am Okugula AI, your AI assistant. I am here to help you!",
+  "menu": "📋 Menu",
+  "mainMenu": {
+    "changeLanguage": "🌐 Change Language",
+    "fileComplaint": "📝 File a Complaint",
+    "joinTeam": "👥 Join the Team"
+  },
+  "languageMenu": {
+    "title": "Select language:",
+    "russian": "🇷🇺 Русский",
+    "english": "🇬🇧 English",
+    "kyrgyz": "🇰🇬 Кыргызча",
+    "changed": "Language successfully changed to English!"
+  },
+  "complaint": {
+    "title": "Please select the reason for your complaint:",
+    "reasons": {
+      "service": "Poor Service",
+      "quality": "Quality Issues",
+      "delivery": "Delivery Problems",
+      "other": "Other (write your own reason)"
+    },
+    "customReason": "Please describe the reason for your complaint:",
+    "success": "✅ Your complaint has been successfully submitted!\n\nOur representative will contact you within 24 hours.",
+    "cancelled": "Complaint submission cancelled."
+  },
+  "joinTeam": {
+    "askName": "What is your name?",
+    "askContact": "Please provide your contact number:",
+    "askReason": "Why would you like to join our team?",
+    "success": "✅ Your application has been successfully submitted!\n\nOur representative will contact you within 24 hours.",
+    "cancelled": "Application cancelled."
+  },
+  "buttons": {
+    "back": "⬅️ Back",
+    "cancel": "❌ Cancel"
+  },
+  "errors": {
+    "general": "An error occurred. Please try again."
+  }
+}
