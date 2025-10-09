@@ -1,103 +1,103 @@
 {
-  "greeting": "👋 Hello! I'm Okugula AI, your intelligent support assistant.\n\n🎯 I can help you with:\n• Filing complaints and resolving issues\n• Joining our team (we're hiring!)\n• Switching languages\n\n💬 Select an option from the menu below to get started.",
-  "menu": "📋 Main Menu",
+  "greeting": "👋 Welcome to Okugula AI!\n\nI'm your personal assistant, here to make your experience smooth and hassle-free.\n\n✨ How can I help you today?\n\n📝 **File a Complaint** - We're here to listen and resolve any issues\n👥 **Join Our Team** - Exciting opportunities await!\n🌐 **Change Language** - Speak your language, we speak yours too\n\n💡 Just tap a button below to get started!",
+  "menu": "🏠 Main Menu",
   "mainMenu": {
     "changeLanguage": "🌐 Change Language",
-    "changeLanguageDesc": "Switch between Russian, English, and Kyrgyz",
+    "changeLanguageDesc": "Switch to Russian, English, or Kyrgyz - whatever feels like home",
     "fileComplaint": "📝 File a Complaint",
-    "fileComplaintDesc": "Report service issues, quality problems, or delivery concerns",
+    "fileComplaintDesc": "Something not right? Let us know and we'll make it better",
     "joinTeam": "👥 Join Our Team",
-    "joinTeamDesc": "Apply for open positions - drivers, support staff, and more"
+    "joinTeamDesc": "Be part of something great - we're growing and we want YOU!"
   },
   "languageMenu": {
-    "title": "🌐 Select your preferred language:\n\nAll messages and menus will be displayed in the language you choose.",
+    "title": "🌐 Choose Your Language\n\nPick the language you're most comfortable with, and I'll speak it fluently!\n\n🗣️ All messages, buttons, and menus will switch instantly.",
     "russian": "🇷🇺 Русский",
     "english": "🇬🇧 English",
     "kyrgyz": "🇰🇬 Кыргызча",
-    "changed": "✅ Language successfully changed to English!\n\nAll future messages will be in English."
+    "changed": "✅ Perfect! We're now speaking English!\n\n🎉 All messages from now on will be in English. Feel free to change anytime!"
   },
   "complaint": {
-    "title": "📝 File a Complaint\n\n📊 Step 1 of 4\n\nPlease select the category that best describes your issue:\n\n💡 Tip: Choose the most relevant category for faster resolution.",
+    "title": "📝 We're Here to Help!\n\n📊 Step 1 of 2\n\nFirst, what type of issue are you experiencing?\n\n💡 Don't worry - we'll get this sorted out together!",
     "reasons": {
-      "service": "😞 Poor Service",
-      "serviceDesc": "Staff behavior, waiting time, unprofessional conduct",
-      "quality": "⚠️ Quality Issues",
-      "qualityDesc": "Product defects, damaged goods, not as described",
-      "delivery": "🚚 Delivery Problems",
-      "deliveryDesc": "Late delivery, wrong address, missing items",
-      "other": "📝 Other Issue",
-      "otherDesc": "Custom complaint (describe in your own words)"
+      "service": "😞 Service Issue",
+      "serviceDesc": "Staff attitude, long wait times, or unprofessional behavior",
+      "quality": "⚠️ Product Quality",
+      "qualityDesc": "Defective items, damaged goods, or not what you ordered",
+      "delivery": "🚚 Delivery Problem",
+      "deliveryDesc": "Late arrival, wrong location, or missing items",
+      "other": "� Something Else",
+      "otherDesc": "Tell us in your own words - we're all ears!"
     },
-    "askDetails": "📊 Step 2 of 4\n\n📝 Please provide detailed information about your complaint:\n\n• What exactly happened?\n• When did it occur?\n• Where did it happen?\n\n💡 Tip: More details help us resolve your issue faster.\n\n(Minimum 20 characters, maximum 1000 characters)",
-    "askSeverity": "📊 Step 3 of 4\n\n⚠️ How would you rate the severity of this issue?\n\n1️⃣ Minor inconvenience\n2️⃣ Moderate issue\n3️⃣ Significant problem\n4️⃣ Major issue\n5️⃣ Critical/Urgent\n\nSelect a number from 1 to 5:",
-    "askResolution": "📊 Step 4 of 4\n\n🎯 What would you like us to do to resolve this issue?\n\nSelect your preferred resolution:",
+    "askDetails": "📊 Step 2 of 2\n\n📝 Now, tell us what happened:\n\n🔍 The more details you share, the faster we can help!\n\nPlease include:\n• What went wrong?\n• When did this happen?\n• Where were you?\n• Any other important details\n\n✍️ Take your time - we're listening.\n\n(At least 20 characters, up to 1000)",
+    "askSeverity": "⚠️ How urgent is this for you?\n\nHelp us prioritize:\n\n1️⃣ Minor - No big deal, just FYI\n2️⃣ Moderate - Annoying but manageable\n3️⃣ Significant - This really bothered me\n4️⃣ Major - Very upset, needs attention\n5️⃣ Critical - Extremely urgent!\n\n👆 Tap a number (1-5):",
+    "askResolution": "🎯 How Can We Make This Right?\n\nWhat would make you happy?\n\nChoose what works best for you:",
     "resolutions": {
-      "refund": "💰 Full Refund",
-      "replacement": "🔄 Replacement",
-      "apology": "🙏 Apology & Explanation",
-      "compensation": "🎁 Compensation/Discount",
-      "other": "📝 Other (specify)"
+      "refund": "💰 Money Back",
+      "replacement": "🔄 Send a Replacement",
+      "apology": "🙏 Just an Apology",
+      "compensation": "🎁 Discount or Bonus",
+      "other": "� I Have Another Idea"
     },
-    "askContact": "📞 Would you like us to contact you for follow-up?\n\nIf yes, please provide your phone number in international format:\n\nExample: +996700123456\n\nOr type 'skip' to continue without providing contact.",
-    "confirmSubmission": "Please review your complaint before submitting:",
+    "askContact": "📞 Can We Call You?\n\nWould you like a personal follow-up call?\n\nIf yes, share your number:\n📱 Example: +996700123456\n\nOr type 'skip' if Telegram messages are enough.",
+    "confirmSubmission": "👀 Quick Review\n\nLooks good? Let's send it!",
     "confirmButtons": {
-      "submit": "✅ Submit Complaint",
-      "edit": "✏️ Edit Details",
-      "cancel": "❌ Cancel"
+      "submit": "✅ Yes, Send It!",
+      "edit": "✏️ Let Me Fix Something",
+      "cancel": "❌ Never Mind"
     },
-    "success": "✅ Complaint Successfully Submitted!\n\n🎫 Your ticket number: {ticketNumber}\n\n📅 Submitted: {timestamp}\n\n⏰ Expected response time: {responseTime}\n\n📧 You will receive updates via Telegram.\n\n💡 Save your ticket number for reference.\n\n{businessHours}\n\nThank you for your feedback!",
-    "cancelled": "❌ Complaint submission cancelled.\n\nYour information has been discarded. You can start a new complaint anytime from the main menu.",
-    "customReason": "📝 Please describe your complaint in detail:\n\n💡 Include:\n• What happened\n• When it occurred\n• Any relevant details\n\n(Minimum 20 characters, maximum 1000 characters)"
+    "success": "🎉 Got It! We're On It!\n\n🎫 **Your Reference Number:**\n{ticketNumber}\n\n📅 **Submitted:** {timestamp}\n\n⏰ **We'll Respond:** {responseTime}\n\n� **Updates:** You'll get notifications right here in Telegram!\n\n� **Pro Tip:** Screenshot this number - you might need it later!\n\n{businessHours}\n\n🙏 Thank you for helping us improve! Your feedback matters.",
+    "cancelled": "❌ No Problem!\n\nYour complaint wasn't sent. Everything's been cleared.\n\n💭 Changed your mind? You can always file a complaint later from the main menu.",
+    "customReason": "� Tell Us Your Story\n\nWhat's on your mind? We're here to listen.\n\n✍️ Please share:\n• What happened?\n• When did it happen?\n• How did it make you feel?\n• Anything else we should know?\n\n📝 Be as detailed as you like!\n\n(At least 20 characters, up to 1000)"
   },
   "joinTeam": {
-    "welcome": "👥 Join Our Team!\n\nWe're always looking for talented individuals to join Okugula.\n\n📊 Step 1 of 5\n\nFirst, select the position you're interested in:",
+    "welcome": "🌟 Ready to Join Something Amazing?\n\n📊 Step 1 of 3\n\nWe're building the future of delivery in Kyrgyzstan, and we want YOU on our team!\n\n💼 What role interests you?",
     "positions": {
-      "driver": "🚗 Driver",
-      "driverDesc": "Deliver orders, flexible schedule",
-      "support": "💬 Customer Support",
-      "supportDesc": "Help customers, answer questions",
-      "technical": "💻 Technical Specialist",
-      "technicalDesc": "IT support, development",
-      "other": "📝 Other Position",
-      "otherDesc": "Specify your desired role"
+      "driver": "🚗 Delivery Driver",
+      "driverDesc": "Hit the road, earn great money, be your own boss!",
+      "support": "💬 Customer Hero",
+      "supportDesc": "Make people smile, solve problems, be the friendly voice",
+      "technical": "💻 Tech Wizard",
+      "technicalDesc": "Build cool stuff, solve puzzles, work remotely",
+      "other": "✨ Something Else",
+      "otherDesc": "Have a unique skill? Tell us about it!"
     },
-    "askName": "📊 Step 2 of 5\n\n👤 What is your full name?\n\n💡 Please enter your real name as it appears on your ID.\n\n(2-100 characters, letters only)",
-    "askContact": "📊 Step 3 of 5\n\n📞 Please provide your contact phone number:\n\n💡 We'll use this to schedule an interview.\n\nFormat: +996700123456\n\n(Must start with + and country code)",
-    "askExperience": "📊 Step 4 of 5\n\n💼 Do you have relevant experience for this position?\n\nPlease describe:\n• Previous jobs in this field\n• Years of experience\n• Key skills\n\n(Minimum 10 characters, or type 'none' if no experience)",
-    "askReason": "📊 Step 5 of 5\n\n💭 Why would you like to join our team?\n\nTell us:\n• What motivates you\n• Why Okugula\n• Your career goals\n\n(Minimum 20 characters, maximum 500 characters)",
-    "confirmSubmission": "Please review your application before submitting:",
+    "askName": "📊 Step 2 of 3\n\n👤 What's Your Name?\n\nJust your real name - the one you'd use on official documents.\n\n✍️ First and last name please!\n\n(2-100 characters)",
+    "askContact": "📊 Step 3 of 3\n\n� How Can We Reach You?\n\nDrop your phone number so we can call you for an interview!\n\n💡 Format: +996700123456\n\n(Include country code with +)",
+    "askExperience": "� Tell Us About Your Experience\n\nHave you done this kind of work before?\n\n✨ Share:\n• Previous similar jobs\n• How long you've been doing this\n• Special skills you have\n\n🆕 New to this? No problem! Just type 'none' or 'beginner'\n\n(At least 10 characters)",
+    "askReason": "💭 Why Okugula?\n\nThis is your chance to shine! Tell us:\n\n• What excites you about this job?\n• Why do you want to work with us?\n• What are your dreams and goals?\n\n🎯 Be honest, be yourself!\n\n(20-500 characters)",
+    "confirmSubmission": "👀 Looking Good!\n\nReady to send your application?",
     "confirmButtons": {
-      "submit": "✅ Submit Application",
-      "edit": "✏️ Edit Details",
-      "cancel": "❌ Cancel"
+      "submit": "🚀 Yes, Send It!",
+      "edit": "✏️ Wait, Let Me Change Something",
+      "cancel": "❌ Not Ready Yet"
     },
-    "success": "✅ Application Successfully Submitted!\n\n🎫 Application ID: {applicationId}\n\n📅 Submitted: {timestamp}\n\n📋 Next Steps:\n1️⃣ Our HR team will review your application (1-3 business days)\n2️⃣ If selected, we'll contact you for an interview\n3️⃣ Interview scheduling via phone/Telegram\n\n⏰ Expected response: {responseTime}\n\n{businessHours}\n\n💡 Keep your phone accessible. Good luck!",
-    "cancelled": "❌ Application cancelled.\n\nYour information has been discarded. You can apply anytime from the main menu.",
+    "success": "🎉 Awesome! Your Application is In!\n\n🎫 **Application ID:**\n{applicationId}\n\n📅 **Submitted:** {timestamp}\n\n📋 **What Happens Next:**\n\n1️⃣ Our HR team reviews your application (usually 1-3 days)\n2️⃣ If you're a good fit, we'll call you! 📞\n3️⃣ Quick interview (phone or in-person)\n4️⃣ Welcome to the team! 🎊\n\n⏰ **Expect to hear from us:** {responseTime}\n\n{businessHours}\n\n� **Keep your phone handy!**\n\n🍀 Good luck! We're excited to meet you!",
+    "cancelled": "❌ No Worries!\n\nYour application wasn't sent.\n\n💭 Take your time! When you're ready, just come back to the main menu and try again.\n\n✨ We'll be here waiting!",
     "positionSpecific": {
-      "driver": "🚗 Additional info for drivers:\n• Valid driver's license required\n• Own vehicle preferred\n• Flexible working hours\n• Competitive pay per delivery",
-      "support": "💬 Additional info for support role:\n• Fluent in Russian/Kyrgyz/English\n• Good communication skills\n• Computer literacy required\n• Training provided",
-      "technical": "💻 Additional info for technical role:\n• Programming experience preferred\n• Problem-solving skills\n• Remote work possible\n• Competitive salary"
+      "driver": "🚗 **Driver Perks:**\n✅ Valid license needed\n✅ Own car is a plus (but not required)\n✅ Work when YOU want\n✅ Great pay per delivery\n✅ Weekly bonuses for top performers!",
+      "support": "💬 **Support Role Details:**\n✅ Speak Russian/Kyrgyz/English? Perfect!\n✅ Love helping people? Even better!\n✅ Basic computer skills needed\n✅ Full training provided\n✅ Work from our cozy office!",
+      "technical": "💻 **Tech Role Info:**\n✅ Know how to code? Great!\n✅ Love solving problems? You'll fit right in!\n✅ Work from anywhere (remote OK!)\n✅ Competitive salary\n✅ Latest tools and tech!"
     }
   },
   "buttons": {
-    "back": "⬅️ Back to Menu",
+    "back": "⬅️ Back",
     "cancel": "❌ Cancel",
     "confirm": "✅ Confirm",
     "edit": "✏️ Edit",
-    "skip": "⏭️ Skip"
+    "skip": "⏭️ Skip This"
   },
   "validation": {
-    "invalidInput": "❌ Invalid input. Please try again.",
-    "tryAgain": "Please enter a valid value."
+    "invalidInput": "❌ Oops! That doesn't look right.\n\nPlease try again with a valid input.",
+    "tryAgain": "Let's try that again - check the format and give it another shot!"
   },
   "errors": {
-    "general": "❌ An error occurred. Please try again.\n\nIf the problem persists, contact support.",
-    "sessionExpired": "⏰ Your session has expired. Please start over from the main menu.",
-    "networkError": "🌐 Network error. Please check your connection and try again."
+    "general": "😅 Oops! Something went wrong on our end.\n\nPlease try again in a moment.\n\n🔧 Still not working? Contact our support team!",
+    "sessionExpired": "⏰ Your session timed out (you were away too long).\n\n🔄 No worries! Just head back to the main menu and start fresh.",
+    "networkError": "🌐 Connection hiccup!\n\nCheck your internet and try again.\n\n📶 Make sure you have a stable connection."
   },
   "common": {
-    "businessHours": "🕐 Business hours: Mon-Fri 9:00-18:00",
-    "processing": "⏳ Processing your request...",
-    "thankYou": "Thank you for using Okugula AI!"
+    "businessHours": "🕐 We're available: Monday-Friday, 9:00 AM - 6:00 PM",
+    "processing": "⏳ Working on it... just a sec!",
+    "thankYou": "🙏 Thanks for choosing Okugula! You're awesome!"
   }
 }
